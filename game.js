@@ -311,9 +311,8 @@
       playGasha();
       const isMilestone = state.count % (BUNDLE_SIZE * 10) === 0;
       if (isMilestone && state.count < TOTAL) {
-        toast(I18N.lang === 'ja'
-          ? `${formatMoneyJa(state.count * BILL_VALUE)} 突破！`
-          : `${yen(state.count * BILL_VALUE)} reached!`);
+        const amount = state.count * BILL_VALUE;
+        toast(I18N.t('toast.reached', { m: I18N.lang === 'ja' ? formatMoneyJa(amount) : yen(amount) }));
         playChime(false, 0.35);
       }
     }
@@ -667,9 +666,15 @@
   renderRewardButtons();
   updateBanner();
 
-  document.querySelectorAll('[data-lang]').forEach((btn) => {
-    btn.addEventListener('click', () => I18N.setLang(btn.dataset.lang));
+  // 言語の切り替え（各言語の名前で並べる）
+  const langSel = document.getElementById('langSel');
+  I18N.languages.forEach(([code, name]) => {
+    const opt = document.createElement('option');
+    opt.value = code;
+    opt.textContent = name;
+    langSel.appendChild(opt);
   });
+  langSel.addEventListener('change', () => I18N.setLang(langSel.value));
   I18N.onChange(renderBest);
   I18N.apply();
 

@@ -649,34 +649,42 @@ body.native .rotate-hint { display: none !important; }
   justify-content: center;
 }
 
-.lang-btn {
-  background: transparent;
+#langSel {
+  background: #fff;
   border: 1px solid #c9bda4;
   border-radius: 999px;
-  padding: 4px 14px;
+  padding: 5px 14px;
   font-family: inherit;
-  font-size: 12px;
-  color: #6b6252;
+  font-size: 13px;
+  color: #6b4a1f;
   cursor: pointer;
-}
-.lang-btn.on {
-  background: #6b4a1f;
-  border-color: #6b4a1f;
-  color: #fff;
+  max-width: 100%;
 }
 
-/* 英語表示：長い文字列に合わせて詰める */
-html[lang="en"] .title { letter-spacing: 0.04em; }
-html[lang="en"] .panel h2 { font-size: 32px; letter-spacing: 0.04em; }
-html[lang="en"] .sample {
+/* 日本語以外：タイトルが長いので詰める */
+html:not([lang="ja"]) .title { letter-spacing: 0.04em; }
+html:not([lang="ja"]) .panel h2 { font-size: 32px; letter-spacing: 0.04em; }
+/* お札の「見本」の印：アルファベットなどの長い語は小さくする */
+html:not([lang="ja"]):not([lang="zh-TW"]):not([lang="ko"]) .sample {
   font-size: calc(var(--bill-w) * 0.09);
   letter-spacing: 0.08em;
   padding: 0 0.1em 0 0.18em;
 }
 
 @media (orientation: landscape) and (max-height: 540px) {
-  html[lang="en"] .title { font-size: 17px; letter-spacing: 0; }
-  html[lang="en"] .panel h2 { font-size: 24px; }
+  html:not([lang="ja"]) .title { font-size: 17px; letter-spacing: 0; }
+  html:not([lang="ja"]) .panel h2 { font-size: 24px; }
+}
+
+/* 右から左の言語（アラビア語）：数字・金額・タイムは左から右のまま表示する */
+[dir="rtl"] .stat-value,
+[dir="rtl"] .result-time,
+[dir="rtl"] .bundles-head b { direction: ltr; unicode-bidi: isolate; }
+[dir="rtl"] .rules { text-align: right; padding-left: 0; padding-right: 1.2em; }
+[dir="rtl"] .bundles-head span:last-child { direction: ltr; unicode-bidi: isolate; }
+[dir="rtl"] .icon-btn { right: auto; left: 16px; }
+@media (orientation: landscape) and (max-height: 540px) {
+  [dir="rtl"] .icon-btn { left: 8px; }
 }
 
 /* ---------- 広告 ---------- */
