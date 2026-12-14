@@ -1,0 +1,120 @@
+{
+ "ja-JP": {
+  "1-title": "1万円札を1万枚めくって、1億円を数えきれ",
+  "2-flip": "お札をタップして、1枚ずつめくろう",
+  "3-gold": "金色に輝くお札で遊べる",
+  "6-result": "自己ベストを更新して、称号をゲット"
+ },
+ "en-US": {
+  "1-title": "Flip 10,000 ¥10,000 bills to count ¥100 million",
+  "2-flip": "Tap the bill to flip it, one by one",
+  "3-gold": "Play a round with shining gold bills",
+  "4-bundles": "Every 100 bills fills a ¥1 million bundle",
+  "5-spurt": "Live amount, count, time and speed",
+  "6-result": "Beat your best time and earn a title"
+ },
+ "es-419": {
+  "1-title": "Voltea 10.000 billetes de ¥10.000 y cuenta 100 millones de yenes",
+  "2-flip": "Toca el billete para voltearlo, uno por uno",
+  "3-gold": "Juega una ronda con billetes dorados",
+  "4-bundles": "Cada 100 billetes completas un fajo de ¥1 millón",
+  "5-spurt": "Monto, billetes, tiempo y velocidad en vivo",
+  "6-result": "Supera tu mejor tiempo y gana un título"
+ },
+ "pt-BR": {
+  "1-title": "Vire 10.000 notas de ¥10.000 e conte 100 milhões de ienes",
+  "2-flip": "Toque na nota para virá-la, uma por uma",
+  "3-gold": "Jogue uma rodada com notas douradas",
+  "4-bundles": "A cada 100 notas, um maço de ¥1 milhão",
+  "5-spurt": "Valor, notas, tempo e velocidade ao vivo",
+  "6-result": "Bata seu recorde e ganhe um título"
+ },
+ "de-DE": {
+  "1-title": "Blättere 10.000 Scheine à ¥10.000 um und zähle 100 Mio. Yen",
+  "2-flip": "Tippe auf den Schein, um ihn umzublättern",
+  "3-gold": "Spiele eine Runde mit goldenen Scheinen",
+  "4-bundles": "Alle 100 Scheine ergeben ein Bündel zu ¥1 Mio.",
+  "5-spurt": "Betrag, Anzahl, Zeit und Tempo live",
+  "6-result": "Schlage deine Bestzeit und hol dir einen Titel"
+ },
+ "fr-FR": {
+  "1-title": "Retournez 10 000 billets de 10 000 ¥ pour compter 100 millions de yens",
+  "2-flip": "Touchez le billet pour le retourner, un par un",
+  "3-gold": "Jouez une partie avec des billets dorés",
+  "4-bundles": "Tous les 100 billets, une liasse de 1 million de ¥",
+  "5-spurt": "Montant, nombre, temps et vitesse en direct",
+  "6-result": "Battez votre record et gagnez un titre"
+ },
+ "it-IT": {
+  "1-title": "Gira 10.000 banconote da ¥10.000 e conta 100 milioni di yen",
+  "2-flip": "Tocca la banconota per girarla, una alla volta",
+  "3-gold": "Gioca una partita con banconote dorate",
+  "4-bundles": "Ogni 100 banconote, una mazzetta da ¥1 milione",
+  "5-spurt": "Importo, numero, tempo e velocità in diretta",
+  "6-result": "Batti il tuo record e ottieni un titolo"
+ },
+ "ko-KR": {
+  "1-title": "1만 엔권 1만 장을 넘겨 1억 엔을 세어 보세요",
+  "2-flip": "지폐를 탭해서 한 장씩 넘기세요",
+  "3-gold": "황금 지폐로 한 판 즐겨 보세요",
+  "4-bundles": "100장마다 100만 엔 다발이 완성돼요",
+  "5-spurt": "금액·장수·시간·속도를 실시간으로 표시",
+  "6-result": "최고 기록을 깨고 칭호를 받으세요"
+ },
+ "zh-TW": {
+  "1-title": "翻動1萬張萬元日鈔，數完一億日圓",
+  "2-flip": "點一下鈔票，一張一張翻過去",
+  "3-gold": "用閃亮的金色鈔票玩一局",
+  "4-bundles": "每100張就湊成一捆100萬日圓",
+  "5-spurt": "即時顯示金額、張數、時間與速度",
+  "6-result": "刷新最佳紀錄，贏得稱號"
+ },
+ "id": {
+  "1-title": "Balik 10.000 lembar uang ¥10.000 dan hitung 100 juta yen",
+  "2-flip": "Ketuk uang kertas untuk membaliknya satu per satu",
+  "3-gold": "Main satu ronde dengan uang kertas emas",
+  "4-bundles": "Setiap 100 lembar jadi satu ikat ¥1 juta",
+  "5-spurt": "Jumlah, lembar, waktu, dan kecepatan secara langsung",
+  "6-result": "Kalahkan rekormu dan raih gelar"
+ },
+ "ru-RU": {
+  "1-title": "Переверните 10 000 купюр по ¥10 000 и сосчитайте 100 миллионов иен",
+  "2-flip": "Нажимайте на купюру, чтобы перевернуть её",
+  "3-gold": "Сыграйте раунд с золотыми купюрами",
+  "4-bundles": "Каждые 100 купюр — пачка на ¥1 миллион",
+  "5-spurt": "Сумма, купюры, время и скорость в реальном времени",
+  "6-result": "Побейте свой рекорд и получите звание"
+ },
+ "vi": {
+  "1-title": "Lật 10.000 tờ ¥10.000 để đếm đủ 100 triệu yên",
+  "2-flip": "Chạm vào tờ tiền để lật từng tờ",
+  "3-gold": "Chơi một ván với những tờ tiền vàng",
+  "4-bundles": "Cứ 100 tờ là đủ một cọc ¥1 triệu",
+  "5-spurt": "Hiện số tiền, số tờ, thời gian và tốc độ",
+  "6-result": "Phá kỷ lục của bạn và nhận danh hiệu"
+ },
+ "tr-TR": {
+  "1-title": "10.000 adet ¥10.000'lik banknotu çevir, 100 milyon yen say",
+  "2-flip": "Banknota dokun ve tek tek çevir",
+  "3-gold": "Altın banknotlarla bir tur oyna",
+  "4-bundles": "Her 100 banknotta ¥1 milyonluk bir deste",
+  "5-spurt": "Tutar, adet, süre ve hız anlık gösterilir",
+  "6-result": "Rekorunu kır ve bir unvan kazan"
+ },
+ "th": {
+  "1-title": "พลิกธนบัตร ¥10,000 ครบ 10,000 ใบ นับให้ถึงร้อยล้านเยน",
+  "2-flip": "แตะธนบัตรเพื่อพลิกทีละใบ",
+  "3-gold": "เล่นหนึ่งรอบด้วยธนบัตรสีทอง",
+  "4-bundles": "ทุก 100 ใบจะได้ธนบัตรหนึ่งปึก ¥1 ล้าน",
+  "5-spurt": "แสดงยอดเงิน จำนวนใบ เวลา และความเร็วแบบเรียลไทม์",
+  "6-result": "ทำลายสถิติของคุณและรับฉายา"
+ },
+ "ar": {
+  "1-title": "اقلب 10,000 ورقة من فئة 10,000 ين وعُدّ مئة مليون ين",
+  "2-flip": "انقر على الورقة النقدية لتقلبها واحدة تلو الأخرى",
+  "3-gold": "العب جولة بأوراق نقدية ذهبية",
+  "4-bundles": "كل 100 ورقة تصنع رزمة بقيمة مليون ين",
+  "5-spurt": "المبلغ والعدد والوقت والسرعة مباشرةً",
+  "6-result": "حطّم رقمك القياسي واحصل على لقب"
+ }
+}
