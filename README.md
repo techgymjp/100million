@@ -31,7 +31,7 @@
 | ベトナム語 | 50 万ドン | 5 tỷ đồng | `images/notes/vnd-500000.jpg` |
 | トルコ語 | 200 リラ | 2 Milyon Lira | `images/notes/try-200.jpg` |
 | タイ語 | 1,000 バーツ | สิบล้านบาท | `images/notes/thb-1000.jpg` |
-| アラビア語 | 500 サウジ・リヤル | خمسة ملايين ريال | `images/notes/sar-500.jpg` |
+| アラビア語 | 1,000 UAE ディルハム | عشرة ملايين درهم | `images/notes/aed-1000.jpg` |
 
 200 ユーロ札は欧州中央銀行（ECB）の公式見本画像（https://www.ecb.europa.eu/euro/banknotes/images/html/index.en.html 、72dpi・「Specimen」入り。ECB の複製ルール Decision ECB/2013/10 に従い、加工せずに使う）。
 

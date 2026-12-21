@@ -16,7 +16,7 @@ const Currency = (() => {
     vi: { code: 'VND', note: 500000, locale: 'vi-VN', img: 'images/notes/vnd-500000.jpg' },
     tr: { code: 'TRY', note: 200, locale: 'tr-TR', img: 'images/notes/try-200.jpg' },
     th: { code: 'THB', note: 1000, locale: 'th-TH', img: 'images/notes/thb-1000.jpg' },
-    ar: { code: 'SAR', note: 500, locale: 'ar-SA-u-nu-latn', img: 'images/notes/sar-500.jpg' },
+    ar: { code: 'AED', note: 1000, locale: 'ar-AE-u-nu-latn', img: 'images/notes/aed-1000.jpg' },
   };
   const current = () => LIST[window.I18N ? I18N.lang : 'ja'] || LIST.en;
 
