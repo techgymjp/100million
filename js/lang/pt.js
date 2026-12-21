@@ -1,10 +1,10 @@
 // Português（js/i18n.js が読む。Web 版だけの行は末尾の印で見分け、アプリ用のビルドで取り除く）
 (window.I18N_LANGS = window.I18N_LANGS || {})["pt"] = {
-  "doc.title": "100 milhões de ienes",
-  "title": "100 milhões de ienes",
+  "doc.title": "2 milhões de reais",
+  "title": "2 milhões de reais",
   "aria.mute": "Som liga/desliga",
   "aria.stack": "Virar uma nota",
-  "alt.bill": "nota de 10.000 ienes",
+  "alt.bill": "nota de 200 reais",
   "sample": "AMOSTRA",
   "stat.money": "Valor",
   "stat.count": "Notas",
@@ -12,14 +12,14 @@
   "stat.time": "Tempo",
   "stat.speed": "Velocidade",
   "stat.speedUnit": " notas/s",
-  "bundles.label": "Maços (¥1.000.000 cada)",
+  "bundles.label": "Maços (R$ 20.000 cada)",
   "bundles.of": " / 100",
   "hint.web": "Toque ou clique na nota, ou aperte Espaço para virar", // web-only
   "hint.app": "Toque na nota para virar",
   "hint.go": "Isso aí! Continue virando!",
   "rotate.text": "Vire o celular <b>na horizontal</b><br>para ver as notas maiores", // web-only
   "rotate.skip": "Continuar na vertical", // web-only
-  "start.lead": "Vire <b>10.000</b> notas de ¥10.000<br>e conte 100 milhões de ienes o mais rápido possível.",
+  "start.lead": "Vire <b>10.000</b> notas de R$ 200<br>e conte 2 milhões de reais o mais rápido possível.",
   "rule.tap": "Toque ou clique na nota, ou aperte <kbd>Space</kbd> <kbd>Enter</kbd> <kbd>F</kbd> <kbd>J</kbd> para virar uma nota", // web-only
   "rule.tapApp": "Toque na nota para virar uma",
   "rule.timer": "O cronômetro começa quando você vira a primeira nota",
@@ -38,7 +38,7 @@
   "pause.lead": "O cronômetro está parado.",
   "pause.resume": "Continuar",
   "pause.quit": "Início",
-  "result.sub": "Você contou 100 milhões de ienes!",
+  "result.sub": "Você contou 2 milhões de reais!",
   "result.avg": "Média: {v} notas/s",
   "result.newBest": "Novo recorde pessoal! ",
   "best": "Melhor tempo: {t}",
@@ -46,16 +46,16 @@
   "share.copy": "Copiar", // web-only
   "share.copied": "Copiado", // web-only
   "share.native": "Compartilhar resultado",
-  "share.title": "100 milhões de ienes",
+  "share.title": "2 milhões de reais",
   "share.dialog": "Compartilhar resultado",
-  "share.text": "Virei 10.000 notas de ¥10.000 e contei 100 milhões de ienes em {t}! #100MillionYen",
+  "share.text": "Virei 10.000 notas de R$ 200 e contei 2 milhões de reais em {t}! #CashCount",
   "retry": "Jogar de novo",
   "footer": "* As notas na tela são amostras.",
   "rank.0": "Mestre lendário da contagem",
   "rank.1": "Craque do caixa do banco",
   "rank.2": "Contador habilidoso",
   "rank.3": "Caixa dedicado",
-  "rank.4": "100 milhões de ienes contados!",
+  "rank.4": "2 milhões de reais contados!",
   "reward.btn": "▶ Veja um anúncio e jogue com notas douradas",
   "reward.loading": "Carregando anúncio…",
   "reward.fail": "Não foi possível carregar o anúncio",

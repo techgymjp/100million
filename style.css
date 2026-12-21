@@ -10,7 +10,8 @@
   --panel-text: #2b2418;
   --accent: #c0392b;
   --bill-w: min(520px, 84vw);
-  --bill-h: calc(var(--bill-w) * 373 / 800);
+  --bill-ratio: 2.1448;  /* 紙幣の横 ÷ 縦（js/currency.js が画像から設定する） */
+  --bill-h: calc(var(--bill-w) / var(--bill-ratio));
 }
 
 * { box-sizing: border-box; }
@@ -526,7 +527,7 @@ kbd {
 @media (orientation: landscape) and (max-height: 540px) {
   :root {
     --side-w: clamp(170px, 24vw, 220px);
-    --bill-w: min(calc(100vw - var(--side-w) - 40px), calc((100dvh - 56px) * 800 / 373));
+    --bill-w: min(calc(100vw - var(--side-w) - 40px), calc((100dvh - 56px) * var(--bill-ratio)));
   }
 
   body {

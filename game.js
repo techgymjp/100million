@@ -2,7 +2,6 @@
   'use strict';
 
   const TOTAL = 10000;          // めくる枚数
-  const BILL_VALUE = 10000;     // 1枚あたりの金額
   const BUNDLE_SIZE = 100;      // 1束（100万円）あたりの枚数
   const MAX_FLYING = 14;        // 同時に表示する飛んでいくお札の上限
   const BEST_KEY = '100million.best';
@@ -70,7 +69,8 @@
   };
 
   // ---------- 表示ヘルパー ----------
-  const yen = (n) => '¥' + n.toLocaleString('ja-JP');
+  // 金額の表示と 1 枚あたりの金額は、言語ごとのお金（js/currency.js）で決まる
+  const yen = (n) => Currency.format(n);
 
   function formatTime(ms) {
     const totalCs = Math.floor(ms / 10);
@@ -311,7 +311,7 @@
       playGasha();
       const isMilestone = state.count % (BUNDLE_SIZE * 10) === 0;
       if (isMilestone && state.count < TOTAL) {
-        const amount = state.count * BILL_VALUE;
+        const amount = state.count * Currency.note;
         toast(I18N.t('toast.reached', { m: I18N.lang === 'ja' ? formatMoneyJa(amount) : yen(amount) }));
         playChime(false, 0.35);
       }
@@ -322,7 +322,7 @@
 
   function renderCount() {
     els.count.textContent = state.count.toLocaleString('ja-JP');
-    els.money.textContent = yen(state.count * BILL_VALUE);
+    els.money.textContent = yen(state.count * Currency.note);
     els.progressBar.style.width = (state.count / TOTAL * 100) + '%';
 
     const remaining = TOTAL - state.count;
@@ -675,7 +675,13 @@
     langSel.appendChild(opt);
   });
   langSel.addEventListener('change', () => I18N.setLang(langSel.value));
-  I18N.onChange(renderBest);
+  I18N.onChange(() => {
+    // 言語を変えたら、その国の紙幣と金額の表示にする
+    Currency.applyNote();
+    renderBest();
+    renderCount();
+  });
+  Currency.applyNote();
   I18N.apply();
 
   buildBundles();

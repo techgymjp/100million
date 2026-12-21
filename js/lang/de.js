@@ -1,10 +1,10 @@
 // Deutsch（js/i18n.js が読む。Web 版だけの行は末尾の印で見分け、アプリ用のビルドで取り除く）
 (window.I18N_LANGS = window.I18N_LANGS || {})["de"] = {
-  "doc.title": "100 Millionen Yen",
-  "title": "100 Millionen Yen",
+  "doc.title": "2 Millionen Euro",
+  "title": "2 Millionen Euro",
   "aria.mute": "Ton an/aus",
   "aria.stack": "Schein umblättern",
-  "alt.bill": "10.000-Yen-Schein",
+  "alt.bill": "200-Euro-Schein",
   "sample": "MUSTER",
   "stat.money": "Betrag",
   "stat.count": "Scheine",
@@ -12,14 +12,14 @@
   "stat.time": "Zeit",
   "stat.speed": "Tempo",
   "stat.speedUnit": " Sch./s",
-  "bundles.label": "Bündel (je ¥1.000.000)",
+  "bundles.label": "Bündel (je 20.000 €)",
   "bundles.of": " / 100",
   "hint.web": "Tippe oder klicke auf den Schein oder drücke die Leertaste", // web-only
   "hint.app": "Tippe auf den Schein, um ihn umzublättern",
   "hint.go": "Weiter so! Immer weiterblättern!",
   "rotate.text": "Dreh dein Handy ins <b>Querformat</b><br>für größere Scheine", // web-only
   "rotate.skip": "Im Hochformat weiterspielen", // web-only
-  "start.lead": "Blättere <b>10.000</b> Scheine à ¥10.000 um<br>und zähle so schnell wie möglich 100 Millionen Yen.",
+  "start.lead": "Blättere <b>10.000</b> 200-Euro-Scheine um<br>und zähle so schnell wie möglich 2 Millionen Euro.",
   "rule.tap": "Tippe oder klicke auf den Schein oder drücke <kbd>Space</kbd> <kbd>Enter</kbd> <kbd>F</kbd> <kbd>J</kbd>, um einen Schein umzublättern", // web-only
   "rule.tapApp": "Tippe auf den Schein, um einen umzublättern",
   "rule.timer": "Die Zeit läuft ab dem ersten Schein",
@@ -38,7 +38,7 @@
   "pause.lead": "Die Zeit ist angehalten.",
   "pause.resume": "Weiter",
   "pause.quit": "Titel",
-  "result.sub": "Du hast 100 Millionen Yen gezählt!",
+  "result.sub": "Du hast 2 Millionen Euro gezählt!",
   "result.avg": "Durchschnitt: {v} Scheine/s",
   "result.newBest": "Neue Bestzeit! ",
   "best": "Bestzeit: {t}",
@@ -46,16 +46,16 @@
   "share.copy": "Kopieren", // web-only
   "share.copied": "Kopiert", // web-only
   "share.native": "Ergebnis teilen",
-  "share.title": "100 Millionen Yen",
+  "share.title": "2 Millionen Euro",
   "share.dialog": "Ergebnis teilen",
-  "share.text": "Ich habe 10.000 Scheine à ¥10.000 umgeblättert und 100 Millionen Yen in {t} gezählt! #100MillionYen",
+  "share.text": "Ich habe 10.000 200-Euro-Scheine umgeblättert und 2 Millionen Euro in {t} gezählt! #CashCount",
   "retry": "Nochmal",
   "footer": "* Die Scheine auf dem Bildschirm sind Muster.",
   "rank.0": "Legendärer Geldzähler",
   "rank.1": "Ass am Bankschalter",
   "rank.2": "Gewiefter Buchhalter",
   "rank.3": "Gewissenhafter Kassenwart",
-  "rank.4": "100 Millionen Yen gezählt!",
+  "rank.4": "2 Millionen Euro gezählt!",
   "reward.btn": "▶ Werbung ansehen und mit goldenen Scheinen spielen",
   "reward.loading": "Werbung wird geladen…",
   "reward.fail": "Werbung konnte nicht geladen werden",

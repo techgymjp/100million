@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
     <!-- 端末の言語がこの言語のときのアプリ名（ホーム画面に出る短い名前） -->
-    <string name="app_name">مئة مليون ين</string>
-    <string name="title_activity_main">مئة مليون ين</string>
+    <string name="app_name">خمسة ملايين ريال</string>
+    <string name="title_activity_main">خمسة ملايين ريال</string>
 </resources>

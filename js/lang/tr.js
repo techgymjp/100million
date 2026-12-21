@@ -1,10 +1,10 @@
 // Türkçe（js/i18n.js が読む。Web 版だけの行は末尾の印で見分け、アプリ用のビルドで取り除く）
 (window.I18N_LANGS = window.I18N_LANGS || {})["tr"] = {
-  "doc.title": "100 Milyon Yen",
-  "title": "100 Milyon Yen",
+  "doc.title": "2 Milyon Lira",
+  "title": "2 Milyon Lira",
   "aria.mute": "Ses açık/kapalı",
   "aria.stack": "Banknotu çevir",
-  "alt.bill": "10.000 yenlik banknot",
+  "alt.bill": "200 liralık banknot",
   "sample": "NUMUNE",
   "stat.money": "Tutar",
   "stat.count": "Banknot",
@@ -12,14 +12,14 @@
   "stat.time": "Süre",
   "stat.speed": "Hız",
   "stat.speedUnit": " adet/sn",
-  "bundles.label": "Desteler (her biri ¥1.000.000)",
+  "bundles.label": "Desteler (her biri 20.000 ₺)",
   "bundles.of": " / 100",
   "hint.web": "Banknota dokun/tıkla ya da Boşluk tuşuna bas", // web-only
   "hint.app": "Çevirmek için banknota dokun",
   "hint.go": "Harika! Çevirmeye devam!",
   "rotate.text": "Telefonunu <b>yatay</b> çevir,<br>banknotlar büyüsün", // web-only
   "rotate.skip": "Dikey oynamaya devam et", // web-only
-  "start.lead": "<b>10.000</b> adet ¥10.000'lik banknotu çevir<br>ve 100 milyon yeni olabildiğince hızlı say.",
+  "start.lead": "<b>10.000</b> adet 200 liralık banknotu çevir<br>ve 2 milyon lirayı olabildiğince hızlı say.",
   "rule.tap": "Banknota dokun/tıkla ya da <kbd>Space</kbd> <kbd>Enter</kbd> <kbd>F</kbd> <kbd>J</kbd> tuşlarıyla bir banknot çevir", // web-only
   "rule.tapApp": "Bir banknot çevirmek için banknota dokun",
   "rule.timer": "Süre ilk banknotu çevirdiğinde başlar",
@@ -38,7 +38,7 @@
   "pause.lead": "Süre durduruldu.",
   "pause.resume": "Devam et",
   "pause.quit": "Ana ekran",
-  "result.sub": "100 milyon yeni saydın!",
+  "result.sub": "2 milyon lirayı saydın!",
   "result.avg": "Ortalama {v} adet/sn",
   "result.newBest": "Yeni kişisel rekor! ",
   "best": "En iyi süre: {t}",
@@ -46,16 +46,16 @@
   "share.copy": "Kopyala", // web-only
   "share.copied": "Kopyalandı", // web-only
   "share.native": "Sonucu paylaş",
-  "share.title": "100 Milyon Yen",
+  "share.title": "2 Milyon Lira",
   "share.dialog": "Sonucu paylaş",
-  "share.text": "10.000 adet ¥10.000'lik banknotu çevirip 100 milyon yeni {t} sürede saydım! #100MillionYen",
+  "share.text": "10.000 adet 200 liralık banknotu çevirip 2 milyon lirayı {t} sürede saydım! #CashCount",
   "retry": "Tekrar oyna",
   "footer": "* Ekrandaki banknotlar numunedir.",
   "rank.0": "Efsanevi Para Sayma Ustası",
   "rank.1": "Banka Veznesinin Ası",
   "rank.2": "Usta Muhasebeci",
   "rank.3": "Titiz Kasiyer",
-  "rank.4": "100 milyon yen sayıldı!",
+  "rank.4": "2 milyon lira sayıldı!",
   "reward.btn": "▶ Reklam izle, altın banknotlarla oyna",
   "reward.loading": "Reklam yükleniyor…",
   "reward.fail": "Reklam yüklenemedi",

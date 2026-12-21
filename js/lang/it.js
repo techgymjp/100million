@@ -1,10 +1,10 @@
 // Italiano（js/i18n.js が読む。Web 版だけの行は末尾の印で見分け、アプリ用のビルドで取り除く）
 (window.I18N_LANGS = window.I18N_LANGS || {})["it"] = {
-  "doc.title": "100 milioni di yen",
-  "title": "100 milioni di yen",
+  "doc.title": "2 milioni di euro",
+  "title": "2 milioni di euro",
   "aria.mute": "Audio sì/no",
   "aria.stack": "Gira una banconota",
-  "alt.bill": "banconota da 10.000 yen",
+  "alt.bill": "banconota da 200 euro",
   "sample": "FAC-SIMILE",
   "stat.money": "Importo",
   "stat.count": "Banconote",
@@ -12,14 +12,14 @@
   "stat.time": "Tempo",
   "stat.speed": "Velocità",
   "stat.speedUnit": " banc./s",
-  "bundles.label": "Mazzette (¥1.000.000 l'una)",
+  "bundles.label": "Mazzette (20.000 € l'una)",
   "bundles.of": " / 100",
   "hint.web": "Tocca o clicca la banconota, o premi Spazio per girarla", // web-only
   "hint.app": "Tocca la banconota per girarla",
   "hint.go": "Ottimo! Continua a girare!",
   "rotate.text": "Ruota il telefono <b>in orizzontale</b><br>per banconote più grandi", // web-only
   "rotate.skip": "Continua in verticale", // web-only
-  "start.lead": "Gira <b>10.000</b> banconote da ¥10.000<br>e conta 100 milioni di yen il più velocemente possibile.",
+  "start.lead": "Gira <b>10.000</b> banconote da 200 €<br>e conta 2 milioni di euro il più velocemente possibile.",
   "rule.tap": "Tocca o clicca la banconota, o premi <kbd>Space</kbd> <kbd>Enter</kbd> <kbd>F</kbd> <kbd>J</kbd> per girarne una", // web-only
   "rule.tapApp": "Tocca la banconota per girarne una",
   "rule.timer": "Il tempo parte quando giri la prima banconota",
@@ -38,7 +38,7 @@
   "pause.lead": "Il tempo è fermo.",
   "pause.resume": "Riprendi",
   "pause.quit": "Titolo",
-  "result.sub": "Hai contato 100 milioni di yen!",
+  "result.sub": "Hai contato 2 milioni di euro!",
   "result.avg": "Media: {v} banconote/s",
   "result.newBest": "Nuovo record personale! ",
   "best": "Miglior tempo: {t}",
@@ -46,16 +46,16 @@
   "share.copy": "Copia", // web-only
   "share.copied": "Copiato", // web-only
   "share.native": "Condividi il risultato",
-  "share.title": "100 milioni di yen",
+  "share.title": "2 milioni di euro",
   "share.dialog": "Condividi il risultato",
-  "share.text": "Ho girato 10.000 banconote da ¥10.000 e contato 100 milioni di yen in {t}! #100MillionYen",
+  "share.text": "Ho girato 10.000 banconote da 200 € e contato 2 milioni di euro in {t}! #CashCount",
   "retry": "Gioca ancora",
   "footer": "* Le banconote sullo schermo sono fac-simile.",
   "rank.0": "Leggendario contasoldi",
   "rank.1": "Asso dello sportello bancario",
   "rank.2": "Contabile esperto",
   "rank.3": "Cassiere scrupoloso",
-  "rank.4": "100 milioni di yen contati!",
+  "rank.4": "2 milioni di euro contati!",
   "reward.btn": "▶ Guarda un annuncio e gioca con banconote dorate",
   "reward.loading": "Caricamento annuncio…",
   "reward.fail": "Impossibile caricare l'annuncio",

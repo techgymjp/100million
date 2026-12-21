@@ -1,10 +1,10 @@
 // Tiếng Việt（js/i18n.js が読む。Web 版だけの行は末尾の印で見分け、アプリ用のビルドで取り除く）
 (window.I18N_LANGS = window.I18N_LANGS || {})["vi"] = {
-  "doc.title": "Trăm triệu yên",
-  "title": "Trăm triệu yên",
+  "doc.title": "5 tỷ đồng",
+  "title": "5 tỷ đồng",
   "aria.mute": "Bật/tắt âm thanh",
   "aria.stack": "Lật tờ tiền",
-  "alt.bill": "tờ 10.000 yên",
+  "alt.bill": "tờ 500.000 đồng",
   "sample": "MẪU",
   "stat.money": "Số tiền",
   "stat.count": "Số tờ",
@@ -12,14 +12,14 @@
   "stat.time": "Thời gian",
   "stat.speed": "Tốc độ",
   "stat.speedUnit": " tờ/giây",
-  "bundles.label": "Cọc tiền (mỗi cọc ¥1.000.000)",
+  "bundles.label": "Cọc tiền (mỗi cọc 50 triệu đồng)",
   "bundles.of": " / 100",
   "hint.web": "Chạm/nhấp vào tờ tiền hoặc nhấn phím Cách để lật", // web-only
   "hint.app": "Chạm vào tờ tiền để lật",
   "hint.go": "Tốt lắm! Lật tiếp nào!",
   "rotate.text": "Xoay điện thoại <b>nằm ngang</b><br>để tờ tiền to hơn", // web-only
   "rotate.skip": "Chơi tiếp màn hình dọc", // web-only
-  "start.lead": "Lật <b>10.000</b> tờ ¥10.000<br>và đếm đủ 100 triệu yên nhanh nhất có thể.",
+  "start.lead": "Lật <b>10.000</b> tờ 500.000 đồng<br>và đếm đủ 5 tỷ đồng nhanh nhất có thể.",
   "rule.tap": "Chạm/nhấp vào tờ tiền hoặc nhấn <kbd>Space</kbd> <kbd>Enter</kbd> <kbd>F</kbd> <kbd>J</kbd> để lật một tờ", // web-only
   "rule.tapApp": "Chạm vào tờ tiền để lật một tờ",
   "rule.timer": "Đồng hồ bắt đầu khi lật tờ đầu tiên",
@@ -38,7 +38,7 @@
   "pause.lead": "Đồng hồ đang dừng.",
   "pause.resume": "Tiếp tục",
   "pause.quit": "Màn hình chính",
-  "result.sub": "Bạn đã đếm đủ 100 triệu yên!",
+  "result.sub": "Bạn đã đếm đủ 5 tỷ đồng!",
   "result.avg": "Trung bình {v} tờ/giây",
   "result.newBest": "Kỷ lục cá nhân mới! ",
   "best": "Kỷ lục: {t}",
@@ -46,16 +46,16 @@
   "share.copy": "Sao chép", // web-only
   "share.copied": "Đã sao chép", // web-only
   "share.native": "Chia sẻ kết quả",
-  "share.title": "Trăm triệu yên",
+  "share.title": "5 tỷ đồng",
   "share.dialog": "Chia sẻ kết quả",
-  "share.text": "Mình đã lật 10.000 tờ ¥10.000 và đếm đủ 100 triệu yên trong {t}! #100MillionYen",
+  "share.text": "Mình đã lật 10.000 tờ 500.000 đồng và đếm đủ 5 tỷ đồng trong {t}! #CashCount",
   "retry": "Chơi lại",
   "footer": "* Tờ tiền trên màn hình là tiền mẫu.",
   "rank.0": "Bậc thầy đếm tiền huyền thoại",
   "rank.1": "Át chủ bài quầy giao dịch",
   "rank.2": "Kế toán lão luyện",
   "rank.3": "Thủ quỹ chu đáo",
-  "rank.4": "Đã đếm đủ 100 triệu yên!",
+  "rank.4": "Đã đếm đủ 5 tỷ đồng!",
   "reward.btn": "▶ Xem quảng cáo để chơi với tiền vàng",
   "reward.loading": "Đang tải quảng cáo…",
   "reward.fail": "Không tải được quảng cáo",

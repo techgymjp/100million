@@ -1,10 +1,10 @@
 // Bahasa Indonesia（js/i18n.js が読む。Web 版だけの行は末尾の印で見分け、アプリ用のビルドで取り除く）
 (window.I18N_LANGS = window.I18N_LANGS || {})["id"] = {
-  "doc.title": "100 Juta Yen",
-  "title": "100 Juta Yen",
+  "doc.title": "1 Miliar Rupiah",
+  "title": "1 Miliar Rupiah",
   "aria.mute": "Suara aktif/nonaktif",
   "aria.stack": "Balik uang kertas",
-  "alt.bill": "uang kertas 10.000 yen",
+  "alt.bill": "uang kertas Rp100.000",
   "sample": "SPESIMEN",
   "stat.money": "Jumlah",
   "stat.count": "Lembar",
@@ -12,14 +12,14 @@
   "stat.time": "Waktu",
   "stat.speed": "Kecepatan",
   "stat.speedUnit": " lbr/dtk",
-  "bundles.label": "Ikatan (¥1.000.000 per ikat)",
+  "bundles.label": "Ikatan (Rp10 juta per ikat)",
   "bundles.of": " / 100",
   "hint.web": "Ketuk/klik uang kertas atau tekan Spasi untuk membaliknya", // web-only
   "hint.app": "Ketuk uang kertas untuk membaliknya",
   "hint.go": "Bagus! Terus balik!",
   "rotate.text": "Putar ponselmu ke posisi <b>mendatar</b><br>agar uang kertas lebih besar", // web-only
   "rotate.skip": "Tetap main tegak", // web-only
-  "start.lead": "Balik <b>10.000</b> lembar uang ¥10.000<br>dan hitung 100 juta yen secepat mungkin.",
+  "start.lead": "Balik <b>10.000</b> lembar uang Rp100.000<br>dan hitung 1 miliar rupiah secepat mungkin.",
   "rule.tap": "Ketuk/klik uang kertas, atau tekan <kbd>Space</kbd> <kbd>Enter</kbd> <kbd>F</kbd> <kbd>J</kbd> untuk membalik satu lembar", // web-only
   "rule.tapApp": "Ketuk uang kertas untuk membalik satu lembar",
   "rule.timer": "Waktu mulai saat lembar pertama dibalik",
@@ -38,7 +38,7 @@
   "pause.lead": "Waktu sedang berhenti.",
   "pause.resume": "Lanjutkan",
   "pause.quit": "Judul",
-  "result.sub": "Kamu sudah menghitung 100 juta yen!",
+  "result.sub": "Kamu sudah menghitung 1 miliar rupiah!",
   "result.avg": "Rata-rata {v} lembar/dtk",
   "result.newBest": "Rekor pribadi baru! ",
   "best": "Rekor terbaik: {t}",
@@ -46,16 +46,16 @@
   "share.copy": "Salin", // web-only
   "share.copied": "Tersalin", // web-only
   "share.native": "Bagikan hasil",
-  "share.title": "100 Juta Yen",
+  "share.title": "1 Miliar Rupiah",
   "share.dialog": "Bagikan hasil",
-  "share.text": "Aku membalik 10.000 lembar uang ¥10.000 dan menghitung 100 juta yen dalam {t}! #100MillionYen",
+  "share.text": "Aku membalik 10.000 lembar uang Rp100.000 dan menghitung 1 miliar rupiah dalam {t}! #CashCount",
   "retry": "Main lagi",
   "footer": "* Uang kertas di layar adalah spesimen.",
   "rank.0": "Master Hitung Uang Legendaris",
   "rank.1": "Andalan Teller Bank",
   "rank.2": "Akuntan Andal",
   "rank.3": "Kasir Teliti",
-  "rank.4": "100 juta yen, tuntas dihitung!",
+  "rank.4": "1 miliar rupiah, tuntas dihitung!",
   "reward.btn": "▶ Tonton iklan untuk main dengan uang kertas emas",
   "reward.loading": "Memuat iklan…",
   "reward.fail": "Iklan gagal dimuat",
