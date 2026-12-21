@@ -752,3 +752,7 @@ html[lang="th"] .sample { display: none; }
 
 /* ユーロ札は欧州中央銀行の公式見本画像（「Specimen」の文字入り）をそのまま使い、印を重ねない */
 html[lang="de"] .sample, html[lang="fr"] .sample, html[lang="it"] .sample { display: none; }
+
+/* UAE のお札は建国者の肖像が中央にあるので、「見本」の印を肖像から外した左下に置く。
+   アラビア文字はつなげて書くので、文字のあいだは空けない */
+html[lang="ar"] .sample { left: 24%; top: 72%; font-size: calc(var(--bill-w) * 0.07); letter-spacing: 0; padding: 0 0.2em; }
