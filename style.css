@@ -673,7 +673,10 @@ html:not([lang="ja"]):not([lang="zh-TW"]):not([lang="ko"]) .sample {
 }
 
 @media (orientation: landscape) and (max-height: 540px) {
-  html:not([lang="ja"]) .title { font-size: 17px; letter-spacing: 0; }
+  html:not([lang="ja"]) .title { font-size: 15px; letter-spacing: 0; line-height: 1.15; }
+  /* 長いタイトル（例: 50 миллионов рублей）が音のボタンに重ならないよう、ボタンの分を空ける */
+  .header { padding-right: 48px; }
+  [dir="rtl"] .header { padding-right: 8px; padding-left: 48px; }
   html:not([lang="ja"]) .panel h2 { font-size: 24px; }
 }
 
