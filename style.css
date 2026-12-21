@@ -749,3 +749,6 @@ body:not(.native) .app-only { display: none !important; }
 
 /* タイのお札は国王の肖像なので、顔に「見本」の印を重ねない（画像そのものに「ตัวอย่าง」（見本）の表示がある） */
 html[lang="th"] .sample { display: none; }
+
+/* ユーロ札は欧州中央銀行の公式見本画像（「Specimen」の文字入り）をそのまま使い、印を重ねない */
+html[lang="de"] .sample, html[lang="fr"] .sample, html[lang="it"] .sample { display: none; }

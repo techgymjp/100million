@@ -33,7 +33,9 @@
 | タイ語 | 1,000 バーツ | สิบล้านบาท | `images/notes/thb-1000.jpg` |
 | アラビア語 | 500 サウジ・リヤル | خمسة ملايين ريال | `images/notes/sar-500.jpg` |
 
-`images/notes/` の画像は、実物の紙幣の画像を受け取るまでの仮の絵（通貨と額面だけ。PLACEHOLDER と書いてある）。同じファイル名で差し替えればよい（JPEG、表面、横長、幅 1200px 前後。縦横比は画像のとおりに表示する）。画面では「見本」の印を重ねる。
+200 ユーロ札は欧州中央銀行（ECB）の公式見本画像（https://www.ecb.europa.eu/euro/banknotes/images/html/index.en.html 、72dpi・「Specimen」入り。ECB の複製ルール Decision ECB/2013/10 に従い、加工せずに使う）。
+
+`images/notes/` のうちまだ届いていないものは、実物の紙幣の画像を受け取るまでの仮の絵（通貨と額面だけ。PLACEHOLDER と書いてある）。同じファイル名で差し替えればよい（JPEG、表面、横長、幅 1200px 前後。縦横比は画像のとおりに表示する）。画面では「見本」の印を重ねる。
 
 ## Web 版
 
