@@ -48,7 +48,7 @@
   "share.native": "Bagikan hasil",
   "share.title": "1 Miliar Rupiah",
   "share.dialog": "Bagikan hasil",
-  "share.text": "Aku membalik 10.000 lembar uang Rp100.000 dan menghitung 1 miliar rupiah dalam {t}! #CashCount",
+  "share.text": "Aku membalik 10.000 lembar uang Rp100.000 dan menghitung 1 miliar rupiah dalam {t}! #CashCount #techgym",
   "retry": "Main lagi",
   "footer": "* Uang kertas di layar adalah spesimen.",
   "rank.0": "Master Hitung Uang Legendaris",

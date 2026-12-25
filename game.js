@@ -5,7 +5,7 @@
   const BUNDLE_SIZE = 100;      // 1束（100万円）あたりの枚数
   const MAX_FLYING = 14;        // 同時に表示する飛んでいくお札の上限
   const BEST_KEY = '100million.best';
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-100million/';
+  const SHARE_URL = 'https://techgymjp.github.io/100million/';
 
   // Android アプリ（Capacitor）で動いているか
   const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());

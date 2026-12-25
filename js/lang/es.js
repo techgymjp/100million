@@ -48,7 +48,7 @@
   "share.native": "Compartir resultado",
   "share.title": "10 millones de pesos",
   "share.dialog": "Compartir resultado",
-  "share.text": "¡Volteé 10,000 billetes de $1000 y conté 10 millones de pesos en {t}! #CashCount",
+  "share.text": "¡Volteé 10,000 billetes de $1000 y conté 10 millones de pesos en {t}! #CashCount #techgym",
   "retry": "Jugar de nuevo",
   "footer": "* Los billetes en pantalla son muestras.",
   "rank.0": "Maestro legendario del conteo",

@@ -48,7 +48,7 @@
   "share.native": "分享結果",
   "share.title": "兩千萬元",
   "share.dialog": "分享結果",
-  "share.text": "我翻了1萬張兩千元鈔票，用 {t} 數完兩千萬元！ #CashCount",
+  "share.text": "我翻了1萬張兩千元鈔票，用 {t} 數完兩千萬元！ #CashCount #techgym",
   "retry": "再玩一次",
   "footer": "※ 畫面上的鈔票為樣本。",
   "rank.0": "傳說中的點鈔大師",

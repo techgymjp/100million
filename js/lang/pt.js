@@ -48,7 +48,7 @@
   "share.native": "Compartilhar resultado",
   "share.title": "2 milhões de reais",
   "share.dialog": "Compartilhar resultado",
-  "share.text": "Virei 10.000 notas de R$ 200 e contei 2 milhões de reais em {t}! #CashCount",
+  "share.text": "Virei 10.000 notas de R$ 200 e contei 2 milhões de reais em {t}! #CashCount #techgym",
   "retry": "Jogar de novo",
   "footer": "* As notas na tela são amostras.",
   "rank.0": "Mestre lendário da contagem",

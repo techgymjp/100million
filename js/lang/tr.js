@@ -48,7 +48,7 @@
   "share.native": "Sonucu paylaş",
   "share.title": "2 Milyon Lira",
   "share.dialog": "Sonucu paylaş",
-  "share.text": "10.000 adet 200 liralık banknotu çevirip 2 milyon lirayı {t} sürede saydım! #CashCount",
+  "share.text": "10.000 adet 200 liralık banknotu çevirip 2 milyon lirayı {t} sürede saydım! #CashCount #techgym",
   "retry": "Tekrar oyna",
   "footer": "* Ekrandaki banknotlar numunedir.",
   "rank.0": "Efsanevi Para Sayma Ustası",

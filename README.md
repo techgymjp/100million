@@ -40,7 +40,11 @@
 ## Web 版
 
 ビルド不要の静的サイトです。`index.html` をブラウザで開けば遊べます。
-Vercel では `vercel.json` の設定で `npm run build` を実行し、`www/` を公開します。
+**公開先（GitHub Pages）**：https://techgymjp.github.io/100million/
+`.github/workflows/pages.yml` が既定ブランチへの push ごとに `npm run build` を実行し、`www/` を GitHub Pages に公開します。
+結果画面のシェア（X / LINE / Facebook / コピー、アプリの共有メニュー）はこの URL を共有し、共有文には全言語で `#techgym` を付けます。
+
+以前の公開先の Vercel（`vercel.json`）は残しています。Google Play・AdMob に登録した URL（app-ads.txt など）が指している場合があるため、Vercel のプロジェクトは消さないこと。
 
 アプリ（Android / iOS）は `npm run build:app` で `www/` を作ります。Web 版だけの部分（Google Play のバッジと商標表記、キーボード操作とその説明、X / LINE / Facebook / コピーのシェアボタン、横向きのすすめと全画面化。`index.html` の `<!-- web-only -->` 〜 `<!-- /web-only -->`、`game.js` の `// web-only:start` 〜 `// web-only:end`、`js/i18n.js` の `// web-only` の行）は、アプリに同梱するファイルから取り除きます（CSS で隠すだけにしない。App Store の審査で「隠された機能」とみなされないようにするため）。アプリだけに出す部分には `app-only` のクラスを付ける。
 

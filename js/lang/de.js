@@ -48,7 +48,7 @@
   "share.native": "Ergebnis teilen",
   "share.title": "2 Millionen Euro",
   "share.dialog": "Ergebnis teilen",
-  "share.text": "Ich habe 10.000 200-Euro-Scheine umgeblättert und 2 Millionen Euro in {t} gezählt! #CashCount",
+  "share.text": "Ich habe 10.000 200-Euro-Scheine umgeblättert und 2 Millionen Euro in {t} gezählt! #CashCount #techgym",
   "retry": "Nochmal",
   "footer": "* Die Scheine auf dem Bildschirm sind Muster.",
   "rank.0": "Legendärer Geldzähler",

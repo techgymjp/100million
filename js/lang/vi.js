@@ -48,7 +48,7 @@
   "share.native": "Chia sẻ kết quả",
   "share.title": "5 tỷ đồng",
   "share.dialog": "Chia sẻ kết quả",
-  "share.text": "Mình đã lật 10.000 tờ 500.000 đồng và đếm đủ 5 tỷ đồng trong {t}! #CashCount",
+  "share.text": "Mình đã lật 10.000 tờ 500.000 đồng và đếm đủ 5 tỷ đồng trong {t}! #CashCount #techgym",
   "retry": "Chơi lại",
   "footer": "* Tờ tiền trên màn hình là tiền mẫu.",
   "rank.0": "Bậc thầy đếm tiền huyền thoại",

@@ -48,7 +48,7 @@
   "share.native": "Partager le résultat",
   "share.title": "2 millions d'euros",
   "share.dialog": "Partager le résultat",
-  "share.text": "J'ai retourné 10 000 billets de 200 € et compté 2 millions d'euros en {t} ! #CashCount",
+  "share.text": "J'ai retourné 10 000 billets de 200 € et compté 2 millions d'euros en {t} ! #CashCount #techgym",
   "retry": "Rejouer",
   "footer": "* Les billets à l'écran sont des spécimens.",
   "rank.0": "Maître légendaire du comptage",

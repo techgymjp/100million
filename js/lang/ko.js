@@ -48,7 +48,7 @@
   "share.native": "결과 공유하기",
   "share.title": "5억 원",
   "share.dialog": "결과 공유",
-  "share.text": "5만 원권 1만 장을 넘겨서 5억 원을 {t} 만에 다 셌어요! #CashCount",
+  "share.text": "5만 원권 1만 장을 넘겨서 5억 원을 {t} 만에 다 셌어요! #CashCount #techgym",
   "retry": "다시 하기",
   "footer": "※ 화면 속 지폐는 견본입니다.",
   "rank.0": "전설의 지폐 세기 달인",

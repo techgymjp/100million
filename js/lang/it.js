@@ -48,7 +48,7 @@
   "share.native": "Condividi il risultato",
   "share.title": "2 milioni di euro",
   "share.dialog": "Condividi il risultato",
-  "share.text": "Ho girato 10.000 banconote da 200 € e contato 2 milioni di euro in {t}! #CashCount",
+  "share.text": "Ho girato 10.000 banconote da 200 € e contato 2 milioni di euro in {t}! #CashCount #techgym",
   "retry": "Gioca ancora",
   "footer": "* Le banconote sullo schermo sono fac-simile.",
   "rank.0": "Leggendario contasoldi",

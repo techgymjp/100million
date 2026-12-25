@@ -48,7 +48,7 @@
   "share.native": "Share your result",
   "share.title": "1 Million Dollars",
   "share.dialog": "Share your result",
-  "share.text": "I flipped 10,000 $100 bills and counted $1 million in {t}! #CashCount",
+  "share.text": "I flipped 10,000 $100 bills and counted $1 million in {t}! #CashCount #techgym",
   "retry": "Play again",
   "footer": "* The bills shown on screen are samples.",
   "rank.0": "Legendary Cash Counter",
