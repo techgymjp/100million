@@ -6,7 +6,7 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const out = path.join(root, 'www');
 fs.rmSync(out, { recursive: true, force: true });
-for (const item of ['index.html', 'style.css', 'game.js', 'images', 'js']) {
+for (const item of ['index.html', 'style.css', 'game.js', 'images', 'js', 'ogp.jpg']) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
 }
@@ -30,6 +30,7 @@ if (app) {
   for (const f of fs.readdirSync(path.join(out, 'js', 'lang'))) strip(`js/lang/${f}`, /^.*\/\/ web-only\n/gm);
   strip('game.js', /^[ \t]*\/\/ web-only:start\n[\s\S]*?^[ \t]*\/\/ web-only:end\n/gm);
   fs.rmSync(path.join(out, 'images', 'badges'), { recursive: true, force: true });
+  fs.rmSync(path.join(out, 'ogp.jpg'), { force: true });   // シェア用の画像は Web 版だけ
   // 取り除き忘れがあればビルドを止める（他社ストアへのリンクが残ると App Store の審査で問題になる）
   const langFiles = fs.readdirSync(path.join(out, 'js', 'lang')).map((f) => `js/lang/${f}`);
   for (const file of ['index.html', 'game.js', 'js/i18n.js', ...langFiles]) {
