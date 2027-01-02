@@ -484,33 +484,34 @@
     els.stack.focus({ preventScroll: true });
   }
 
-  // 結果画面の「もう一度」：アプリでは毎回、全画面広告を挟む
-  async function retry() {
-    if (window.Ads && Ads.interstitialAvailable) {
-      els.retryBtn.disabled = true;
-      await Ads.showInterstitial();
-      els.retryBtn.disabled = false;
-    }
-    start();
-  }
-
-  // タイトルに戻るときと、一時停止から再開するときは、毎回全画面広告を挟む（タイマーは止まったまま）
+  // 全画面広告は、1 回遊び終えた結果画面から離れるとき（「もう一度」「タイトルへ」）にだけ出す。
+  // 一時停止の再開・中断では出さない。前の全画面広告から 3 分たっていなければ出さない
+  // （AdMob のポリシー：アプリの内容より広告が多くならないように）
+  const INTERSTITIAL_GAP_MS = 3 * 60 * 1000;
+  let lastFullscreenAd = 0;
   let adBusy = false;
-  async function withInterstitial(next) {
+  async function afterResult(next) {
     if (adBusy) return;
     adBusy = true;
     try {
-      if (window.Ads && Ads.interstitialAvailable) await Ads.showInterstitial();
+      if (window.Ads && Ads.interstitialAvailable && Date.now() - lastFullscreenAd >= INTERSTITIAL_GAP_MS) {
+        els.retryBtn.disabled = true;
+        els.titleBtn.disabled = true;
+        await Ads.showInterstitial();
+        lastFullscreenAd = Date.now();
+      }
     } finally {
+      els.retryBtn.disabled = false;
+      els.titleBtn.disabled = false;
       adBusy = false;
     }
     next();
   }
 
-  // バナーはタイトル・一時停止・結果画面のときだけ出す（プレイ中に連打する場所の近くには出さない）
+  // バナーはタイトルと結果画面のときだけ出す（プレイ中・一時停止中は出さない）
   function updateBanner() {
     if (!window.Ads) return;
-    const overlayShown = [els.startOverlay, els.resultOverlay, els.pauseOverlay]
+    const overlayShown = [els.startOverlay, els.resultOverlay]
       .some((el) => !el.classList.contains('hidden'));
     Ads.setBanner(overlayShown);
   }
@@ -531,6 +532,7 @@
     btn.dataset.i18n = 'reward.loading';
     btn.textContent = I18N.t('reward.loading');
     const result = await Ads.showRewarded();
+    if (result !== 'unavailable') lastFullscreenAd = Date.now();
     if (result === 'rewarded') {
       renderRewardButtons();
       state.goldNext = true;
@@ -616,14 +618,14 @@
   els.stack.addEventListener('contextmenu', (e) => e.preventDefault());
 
   els.startBtn.addEventListener('click', start);
-  els.retryBtn.addEventListener('click', retry);
+  els.retryBtn.addEventListener('click', () => afterResult(start));
   // web-only:start
   els.shareCopy.addEventListener('click', copyShare);
   // web-only:end
   els.shareNative.addEventListener('click', nativeShare);
-  els.resumeBtn.addEventListener('click', () => withInterstitial(resume));
-  els.quitBtn.addEventListener('click', () => withInterstitial(backToTitle));
-  els.titleBtn.addEventListener('click', () => withInterstitial(backToTitle));
+  els.resumeBtn.addEventListener('click', () => resume());
+  els.quitBtn.addEventListener('click', () => backToTitle());
+  els.titleBtn.addEventListener('click', () => afterResult(backToTitle));
 
   // 別アプリやタブに切り替えたら自動で一時停止する
   document.addEventListener('visibilitychange', () => {
@@ -639,7 +641,7 @@
   if (plugin('App')) {
     plugin('App').addListener('backButton', () => {
       if (window.Ads && Ads.showing) return;
-      if (state.paused) withInterstitial(resume);
+      if (state.paused) resume();
       else if (state.playing) pause();
       else plugin('App').exitApp();
     });
